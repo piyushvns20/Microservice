@@ -1,0 +1,17 @@
+{
+  "name": "microservices-sample",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "http-proxy-middleware": "^2.0.6"
+  },
+  "workspaces": [
+    "gateway",
+    "auth-service",
+    "form-service"
+  ]
+}

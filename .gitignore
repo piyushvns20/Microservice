@@ -1,0 +1,6 @@
+gateway/node_modules/
+auth-service/node_modules/
+form-service/node_modules/
+node_modules/
+.env
+.DS_Store
